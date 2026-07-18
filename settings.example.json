@@ -1,0 +1,21 @@
+{
+  "email": "seu_email@provedor.com",
+  "senha_b64": "SUA_SENHA_EM_BASE64",
+  "tipo_conta": "PRACTICE",
+  "ativos": [
+    "EURUSD-OTC",
+    "EURGBP-OTC",
+    "GBPUSD-OTC"
+  ],
+  "valor_base": 2.0,
+  "meta_lucro": 10.0,
+  "stop_loss": 50.0,
+  "auto_login": false,
+  "proxies": [
+    {
+      "host": "proxy1.example.com",
+      "port": 8080,
+      "auth": ["usuario", "senha"]
+    }
+  ]
+}
